@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Parallel Vision · OpenMP image processing</title>
+  <meta name="description" content="Parallel image convolution with OpenMP. Run Gaussian blur, sharpen and Sobel edge detection on 1–16 threads and compare against the sequential output." />
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script>
+    // apply the saved theme before first paint (no flash)
+    (function () {
+      var t = localStorage.getItem('pv-theme') || 'light';
+      var dark = t === 'dark' || (t === 'system' && !matchMedia('(prefers-color-scheme: light)').matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    })();
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+
+  <div class="shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#/dashboard" aria-label="Parallel Vision home">
+        <img src="/img/pv-mark.svg" alt="" />
+        <span><b>Parallel Vision</b><small>OpenMP image engine</small></span>
+      </a>
+      <nav class="nav" id="nav" aria-label="Main"></nav>
+      <div class="sidebar-foot">
+        <button class="kbd-hint" type="button" id="palette-hint"><span>Quick actions</span><span><kbd>Ctrl</kbd> <kbd>K</kbd></span></button>
+        <div class="plan"><span class="plan-dot"></span><div><b>Engine</b><small id="engine-meta">connecting…</small></div></div>
+      </div>
+    </aside>
+
+    <div class="main">
+      <header class="topbar">
+        <button class="icon-btn only-mobile" id="menu-btn" aria-label="Open menu"></button>
+        <div class="crumbs"><span>Parallel Vision</span><span aria-hidden="true">/</span><b id="page-title">Dashboard</b></div>
+        <div class="topbar-right">
+          <button class="search-btn" type="button" id="search-btn" aria-label="Open quick actions"></button>
+          <div class="status-pill" id="status-pill" role="status"><span class="pulse"></span><span id="status-text">Connecting</span></div>
+          <div class="theme-switch" id="theme-switch" role="group" aria-label="Theme"></div>
+          <a class="btn btn-primary" href="#/new" id="new-run-btn"></a>
+        </div>
+      </header>
+      <main class="content" id="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div class="activity" id="activity" hidden></div>
+  <div class="toasts" id="toasts" aria-live="polite"></div>
+  <div class="drawer-backdrop" id="drawer-backdrop" hidden></div>
+  <aside class="drawer" id="drawer" aria-hidden="true"></aside>
+  <div id="palette-root"></div>
+
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

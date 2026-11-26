@@ -1,0 +1,20 @@
+# Python environments & caches
+.venv/
+**/.venv/
+__pycache__/
+*.pyc
+
+# compiled engine (rebuilt by backend/run.sh / make)
+backend/engine/photofilter
+
+# run-time data: user uploads, filtered outputs, job history (private, regenerated)
+backend/data/
+
+# large intermediate images (PNG versions are kept)
+*.ppm
+
+# editor
+.vscode/
+.idea/
+*.log
+

@@ -1,0 +1,16 @@
+workload,filter,threads,run,time_s,checksum,schedule
+big,blur,0,0,4.8028,6392359195665,sequential
+big,blur,0,1,4.8800,6392359195665,sequential
+big,blur,0,2,5.0042,6392359195665,sequential
+big,blur,12,0,0.9740,6392359195665,"static"
+big,blur,12,1,1.1423,6392359195665,"static"
+big,blur,12,2,1.0132,6392359195665,"static"
+big,blur,12,0,0.9364,6392359195665,"dynamic,1"
+big,blur,12,1,0.9665,6392359195665,"dynamic,1"
+big,blur,12,2,1.0102,6392359195665,"dynamic,1"
+big,blur,12,0,0.9430,6392359195665,"dynamic,16"
+big,blur,12,1,0.9673,6392359195665,"dynamic,16"
+big,blur,12,2,0.9700,6392359195665,"dynamic,16"
+big,blur,12,0,1.0435,6392359195665,"guided"
+big,blur,12,1,1.0333,6392359195665,"guided"
+big,blur,12,2,0.9857,6392359195665,"guided"

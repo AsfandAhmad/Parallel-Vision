@@ -1,0 +1,61 @@
+{
+ "license": "NASA images are generally not copyrighted (public domain in the US). NASA does not endorse this project.",
+ "images": [
+  {
+   "file": "hero",
+   "title": "Bahamas shallows",
+   "mission": "ISS Expedition 64, 2020",
+   "nasa_id": "iss064e002482",
+   "source": "https://images.nasa.gov/details/iss064e002482"
+  },
+  {
+   "file": "glaciers",
+   "title": "Himalayan glaciers",
+   "mission": "ISS Expedition 74, 2026",
+   "nasa_id": "iss074e0603582",
+   "source": "https://images.nasa.gov/details/iss074e0603582"
+  },
+  {
+   "file": "coast",
+   "title": "Desert coastline",
+   "mission": "ISS Expedition 64, 2020",
+   "nasa_id": "iss064e002258",
+   "source": "https://images.nasa.gov/details/iss064e002258"
+  },
+  {
+   "file": "dunes",
+   "title": "Sand dunes",
+   "mission": "Space Shuttle STS-103, 1999",
+   "nasa_id": "STS103-728-022",
+   "source": "https://images.nasa.gov/details/STS103-728-022"
+  },
+  {
+   "file": "delta",
+   "title": "River delta",
+   "mission": "ISS Expedition 63, 2020",
+   "nasa_id": "iss063e002730",
+   "source": "https://images.nasa.gov/details/iss063e002730"
+  },
+  {
+   "file": "bahamas",
+   "title": "Bahama Islands",
+   "mission": "Space Shuttle STS-6, 1983",
+   "nasa_id": "s06-45-097",
+   "source": "https://images.nasa.gov/details/s06-45-097"
+  },
+  {
+   "file": "webb",
+   "title": "Webb telescope mirror segment",
+   "mission": "NASA Goddard, 2017",
+   "nasa_id": "GSFC_20171208_Archive_e001917",
+   "source": "https://images.nasa.gov/details/GSFC_20171208_Archive_e001917"
+  },
+  {
+   "file": "city",
+   "title": "City lights at night",
+   "mission": "ISS Expedition 35, 2013",
+   "nasa_id": "iss035e016900",
+   "source": "https://images.nasa.gov/details/iss035e016900"
+  }
+ ]
+}
